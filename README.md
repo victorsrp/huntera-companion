@@ -12,25 +12,34 @@ Vá em **[Releases](../../releases/latest)** e baixe `HUNTERA-Companion-Setup-<v
 - Confira o arquivo pelo SHA-256 publicado em cada Release.
 
 ## O que ele faz
-- **4 contas isoladas:** cada conta tem o próprio login e os próprios dados, então entrar numa não derruba a outra.
-- **Mosaico, Abas e Analyzer:**
-  - Mosaico mostra as contas lado a lado;
+- **4 contas isoladas:** cada conta tem o próprio login e os próprios dados, então entrar numa não derruba a outra. O login fica salvo no seu PC, e dá para entrar com o Google.
+- **Mosaico, Abas e Análise:**
+  - Mosaico mostra as contas lado a lado, todas no layout de desktop do jogo;
   - Abas mostra uma por vez;
-  - Analyzer mostra só os dados, com o jogo de todas as contas parado de desenhar e elas continuando a caçar.
-- **Economia e Ultra Light:** a conta que não está na tela para de desenhar o jogo e sai da memória RAM. Com 4 contas no jogo, o app fica em torno de **500 MB** no Gerenciador de Tarefas.
-- **Analyzer:**
-  - **Party ao vivo:** XP/h, balance/h, DPS, vida, mana, stamina, drops e a hunt atual de cada personagem.
-  - **Análises:** XP e balance por dia, médias, comparação com o período anterior e filtros por conta, personagem e party.
-  - **Patrimônio:** gold na mochila, no baú e em ordens de compra, além das coins. Transferências entre os seus personagens não contam como lucro.
-  - **Leilão de Huntera Coin:** preço, spread, tendência e o histórico das suas negociações.
-  - **Vendas por dinheiro:** registre o valor das suas vendas e veja os compradores agrupados.
-  - **Valores em gold, R$ ou US$**, pela cotação atual.
+  - Análise mostra só os dados, com o jogo de todas as contas parado de desenhar e elas continuando a caçar.
+- **Economia e Ultra Light:** a conta que não está na tela para de desenhar o jogo e sai da memória RAM. Com a janela minimizada, isso vale para todas. Com 4 contas no jogo, medimos cerca de 4,7 GB no mosaico, 1,1 GB com ele minimizado e 0,7 GB na Análise.
+- **Análise**, da operação inteira (até 2 parties de 4), de uma party ou de um personagem:
+  - **Painel:** patrimônio, lucro e o que fazer para lucrar mais. Cada conclusão mostra as provas e o grau de confiança.
+  - **Ao vivo:** lucro e XP por hora, dano, vida, mana, stamina e drops de cada personagem.
+  - **Premium:** quando vence em cada conta, quantas coins faltam e o caminho mais barato até elas, com as taxas: comprar no leilão, criar uma ordem de compra, vender gold no RMT e comprar na loja, ou pagar a loja direto.
+  - **Preço da coin:** candles de 1 hora, 4 horas e 1 dia, média de 9, setups 9.1 a 9.4 e price action, com um placar que mostra quantas vezes cada sinal acertou aqui. O jogo só mostra o preço com o mercado aberto, então o gráfico depende de você abrir o mercado de vez em quando.
+  - **Hunts:** onde vale mais a pena caçar e quais formações rendem mais.
+  - **Gastos:** cada categoria e cada item, e o que sai mais barato no mercado.
+  - **O que comprar:** para cada personagem, quais itens e imbuements valem o preço que estão no leilão agora, pelo dano que ele leva e causa nas hunts, e em quantos dias se pagam. Os atributos e o preço médio chegam quando você entra no jogo; abrir o leilão atualiza para a menor venda do momento.
+  - **Investimentos:** se a troca de item, o tier ou o imbuement se pagou, comparando antes e depois.
+  - **Mercado:** guardar coin ou vender gold, preço da coin e itens do seu loot que valem mais no mercado que no NPC.
+  - **RMT:** quem está vendendo gold e itens por dinheiro no jogo, por quanto, e como isso se compara ao leilão. Entra quando você abre a aba RMT.
+  - **Personagens** e **Dano e skills:** o que melhorar em cada um e as combinações de skills que dão mais dano.
+  - **Patrimônio:** gold por party, baú, coins e vendas por dinheiro. Transferências entre os seus personagens não contam como lucro.
+  - **Projeções:** ganho esperado em 7, 30 e 90 dias, com a faixa de variação.
+  - **Com o app fechado:** ao voltar, mostra quanto gold e XP cada personagem ganhou enquanto isso.
+  - **Valores em gold, R$ ou US$**, pela cotação lida no jogo ou pela que você digitar.
 - **Avisos do Windows** (desligados por padrão): conta saiu do jogo, personagem morreu, personagem parado na hunt, stamina baixa.
 - **Backup do histórico** pelo próprio app.
 
 ## O que ele NÃO faz
 - **Não joga por você:** nada de bot, macro, movimentação, combate, coleta, uso de item ou login automático. Você clica em **Jogar** em cada conta.
-- **Não mexe no jogo:** não injeta scripts e não envia nada ao servidor. Os dados vêm só da leitura da conexão do próprio cliente oficial, a mesma que a aba Network do navegador mostra.
+- **Não mexe no jogo:** não injeta scripts e não envia nada ao servidor. Os dados vêm só da leitura da conexão do próprio cliente oficial, a mesma que a aba Network do navegador mostra. Das páginas, ele lê só duas respostas: a lista de personagens (de onde sai o vencimento da premium) e a tabela de pacotes de coins.
 - **Não usa conexão própria com o servidor:** o jogo roda sempre na página oficial.
 - **Não guarda senha** e não copia os seus cookies. O login é feito por você, no site oficial.
 - **Respeita o limite oficial de 4 contas.**
@@ -38,20 +47,20 @@ Vá em **[Releases](../../releases/latest)** e baixe `HUNTERA-Companion-Setup-<v
 ## Privacidade
 - Tudo fica só no seu PC, em `%APPDATA%\HUNTERA Companion\`. Nada é enviado para fora.
 - Além do site do jogo, o app só consulta as Releases deste repositório no GitHub, para procurar atualizações. Nenhum dado seu vai nessa consulta.
-- Nomes de outros jogadores não são gravados. A única exceção é o comprador de uma venda que **você** confirmou.
+- Nomes de outros jogadores não são gravados, com duas exceções: o comprador de uma venda que **você** confirmou e o vendedor de uma oferta do RMT, que o app apaga quando a oferta sai do ar ou depois de 7 dias sem ser vista.
 - Chat e mensagens privadas não são lidos.
 
 ## Atualizar
 **A partir da versão 0.9.2, o app se atualiza sozinho:**
 - Ao abrir, e a cada 6 h, ele procura uma versão nova aqui nas Releases e baixa em segundo plano.
-- Quando terminar, aparece na barra **"Atualização pronta · Reiniciar"**.
+- Quando terminar, aparece o botão **Atualizar** na barra lateral.
 - O app nunca reinicia sozinho no meio do jogo. Se você não clicar, a atualização é instalada quando você fechar o app.
-- Para procurar na hora, use **Dados → Procurar atualizações**.
+- Para procurar na hora, use **Ajustes → Procurar atualização**.
 
 Versões até a 0.9.1 não se atualizam sozinhas: baixe a mais nova uma vez e rode por cima. Seus dados e logins continuam.
 
 ## Backup e restauração
-- **Fazer backup:** use **Dados → Fazer backup do histórico…**. Os logins não entram no backup.
+- **Fazer backup:** use **Ajustes → Fazer backup**. Os logins não entram no backup.
 - **Restaurar:**
   1. Feche o app.
   2. Copie o arquivo do backup para `%APPDATA%\HUNTERA Companion\data\companion.db`.
