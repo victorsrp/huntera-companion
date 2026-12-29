@@ -21,6 +21,13 @@ Vá em **[Releases](../../releases/latest)** e baixe `HUNTERA-Companion-Setup-<v
 - **Análise**, da operação inteira (até 2 parties de 4), de uma party ou de um personagem:
   - **Painel:** patrimônio, lucro e o que fazer para lucrar mais. Cada conclusão mostra as provas e o grau de confiança.
   - **Ao vivo:** lucro e XP por hora, dano, vida, mana, stamina e drops de cada personagem.
+  - **Guia da hunt:** segue o lugar onde cada personagem está e diz o que usar ali: as magias e runas na ordem da barra, qual poção e em que porcentagem de vida e mana, munição, equipamento, imbuements e ajustes de batalha. Leva em conta a fraqueza dos monstros, o dano que você leva, o preço das poções e o que você já veste, e mostra o que mudar na sua barra atual. O app só recomenda: quem configura é você.
+  - **A melhor combinação para lucrar:** no topo do guia, escolhe tudo junto (itens, tier da arma, imbuements, munição, poções, Roda do Destino e maestria da arma) para a party render mais gold por hora gastando o mínimo. Diz também quem da party cura mais barato e o que parar de usar, porque custa mais do que devolve. Separa o que é de graça, o que é barato e o que é investimento, com o preço e em quantos dias se paga. O ganho sai como faixa, porque só o servidor sabe se mais dano vira mais loot naquele lugar. Para a conta ficar completa, abra uma vez, com o app aberto: a janela da roda, a janela Weapon Proficiency e o santuário de imbuements.
+  - **Bestiário:** quais bestiaries fazer, em que ordem e a que custo, para ganhar +1% de dano por monstro.
+    - **Premium primeiro:** só entram as horas que sobram depois de garantir a premium de 30 dias de todas as contas, no ritmo mais lento medido. Se não sobra nada, a tela diz isso e quando vai sobrar.
+    - **Roteiro pronto:** as hunts para montar no roteiro do jogo, quantas voltas, quando trocar e quais fases pagar.
+    - **Catálogo:** todos os monstros, com busca, e o andamento de cada personagem. Cada número diz se veio do jogo, se foi medido ou se é estimativa. Até você entrar no jogo com esta versão, abates e preços são estimados pelo Tibia.
+    - O app não monta o roteiro nem paga fase: quem faz isso no jogo é você.
   - **Premium:** quando vence em cada conta, quantas coins faltam e o caminho mais barato até elas, com as taxas: comprar no leilão, criar uma ordem de compra, vender gold no RMT e comprar na loja, ou pagar a loja direto.
   - **Preço da coin:** candles de 1 hora, 4 horas e 1 dia, média de 9, setups 9.1 a 9.4 e price action, com um placar que mostra quantas vezes cada sinal acertou aqui. O jogo só mostra o preço com o mercado aberto, então o gráfico depende de você abrir o mercado de vez em quando.
   - **Hunts:** onde vale mais a pena caçar e quais formações rendem mais.
