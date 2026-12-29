@@ -32,13 +32,15 @@ Vá em **[Releases](../../releases/latest)** e baixe `HUNTERA-Companion-Setup-<v
     - **Roteiro pronto:** as hunts para montar no roteiro do jogo, quantas voltas, quando trocar e quais fases pagar.
     - **Catálogo:** todos os monstros, com busca, e o andamento de cada personagem. Cada número diz se veio do jogo, se foi medido ou se é estimativa. Até você entrar no jogo com esta versão, abates e preços são estimados pelo Tibia.
     - O app não monta o roteiro nem paga fase: quem faz isso no jogo é você.
+  - **Bosses:** quais valem a pena, com fraqueza, posição de cada um, caminho, exigências e loot. Escolha os seus e receba a ordem, a conta do roteiro, onde gastar pontos e uma barra única por personagem, em código. Vida, golpes e chance de loot são do Tibia, porque o jogo não envia esses números.
   - **Premium:** quando vence em cada conta, quantas coins faltam e o caminho mais barato até elas, com as taxas: comprar no leilão, criar uma ordem de compra, vender gold no RMT e comprar na loja, ou pagar a loja direto.
   - **Preço da coin:** candles de 1 hora, 4 horas e 1 dia, média de 9, setups 9.1 a 9.4 e price action, com um placar que mostra quantas vezes cada sinal acertou aqui. O jogo só mostra o preço com o mercado aberto, então o gráfico depende de você abrir o mercado de vez em quando.
+  - **Economizar:** o que sobra por hora depois do imbuement, o destino de cada loot em código, preys paradas, material de imbuement mais barato e até quanto vale pagar por stamina.
   - **Hunts:** onde vale mais a pena caçar e quais formações rendem mais.
   - **Gastos:** cada categoria e cada item, e o que sai mais barato no mercado.
   - **O que comprar:** para cada personagem, quais itens e imbuements valem o preço que estão no leilão agora, pelo dano que ele leva e causa nas hunts, e em quantos dias se pagam. Os atributos e o preço médio chegam quando você entra no jogo; abrir o leilão atualiza para a menor venda do momento.
   - **Investimentos:** se a troca de item, o tier ou o imbuement se pagou, comparando antes e depois.
-  - **Mercado:** guardar coin ou vender gold, preço da coin e itens do seu loot que valem mais no mercado que no NPC.
+  - **Mercado:** guardar coin ou vender gold, preço da coin e itens do seu loot que um comprador paga melhor que o NPC. Anúncio sem comprador não conta como ganho.
   - **RMT:** quem está vendendo gold e itens por dinheiro no jogo, por quanto, e como isso se compara ao leilão. Entra quando você abre a aba RMT.
   - **Personagens** e **Dano e skills:** o que melhorar em cada um e as combinações de skills que dão mais dano.
   - **Patrimônio:** gold por party, baú, coins e vendas por dinheiro. Transferências entre os seus personagens não contam como lucro.
