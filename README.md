@@ -23,7 +23,9 @@ Vá em **[Releases](../../releases/latest)** e baixe `HUNTERA-Companion-Setup-<v
   - **Ao vivo:** lucro e XP por hora, dano, vida, mana, stamina e drops de cada personagem.
   - **Onde caçar:** prevê quanto cada hunt do jogo renderia por hora para a sua party, com a faixa, o risco e a certeza de cada previsão. Escolha uma e veja a barra, as poções, o equipamento e os imbuements de cada personagem para ela. Uma aba mostra a previsão conferida com as hunts que vocês já fizeram.
   - **Guia da hunt, com a party primeiro:** abre com a party inteira: o lucro por hora, o papel de cada um, o que trocar e, para cada personagem, a barra de ações em código. É copiar e colar no jogo, em "Import a set from code…". Dali você desce para cada personagem, com a Roda do Destino desenhada, os pontos de cada fatia e a ordem de preencher. A roda também sai como código do planejador do site do Tibia; no HUNTERA, os pontos são postos à mão.
-  - **Um personagem:** segue o lugar onde ele está e diz o que usar ali: as magias e runas na ordem da barra, qual poção e em que porcentagem de vida e mana, munição, equipamento, imbuements e ajustes de batalha. Leva em conta a área de cada magia, runa e flecha, a fraqueza dos monstros, o dano que você leva, o preço das poções e o que você já veste, e mostra o que mudar na sua barra atual. O app só recomenda: quem configura é você.
+  - **Um personagem:** segue o lugar onde ele está e diz o que usar ali: as magias e runas na ordem da barra, qual poção e em que porcentagem de vida e mana, munição, equipamento, imbuements e ajustes de batalha. Leva em conta a área de cada magia, runa e flecha, a fraqueza dos monstros, o dano que você leva, o preço das poções e o que você já veste, e mostra o que mudar na sua barra atual. A recomendação se refaz quando você muda a barra, a roda, um item ou a maestria. O app só recomenda: quem configura é você.
+  - **A prova de cada recomendação:** gráficos de quais magias valem o turno e de quanto cada parte da roda rende por hora. Clique em uma para ver a conta. O valor da roda é estimado pelo dano medido; quando você troca de roda, o app compara as hunts de antes e depois.
+  - **Alcance das magias:** quantos monstros cada magia acertou, comparado com quantos poderia acertar em uma posição melhor.
   - **A melhor combinação para lucrar:** escolhe tudo junto (itens, tier da arma, imbuements, munição, poções, Roda do Destino e maestria da arma) para a party render mais gold por hora gastando o mínimo. Diz também quem da party cura mais barato e o que parar de usar, porque custa mais do que devolve. Separa o que é de graça, o que é barato e o que é investimento, com o preço e em quantos dias se paga. O ganho sai como faixa, porque só o servidor sabe se mais dano vira mais loot naquele lugar. Para a conta ficar completa, abra uma vez, com o app aberto: a janela da roda, a janela Weapon Proficiency e o santuário de imbuements.
   - **Bestiário:** quais bestiaries fazer, em que ordem e a que custo, para ganhar +1% de dano por monstro.
     - **Premium primeiro:** só entram as horas que sobram depois de garantir a premium de 30 dias de todas as contas, no ritmo mais lento medido. Se não sobra nada, a tela diz isso e quando vai sobrar.
@@ -41,6 +43,7 @@ Vá em **[Releases](../../releases/latest)** e baixe `HUNTERA-Companion-Setup-<v
   - **Personagens** e **Dano e skills:** o que melhorar em cada um e as combinações de skills que dão mais dano.
   - **Patrimônio:** gold por party, baú, coins e vendas por dinheiro. Transferências entre os seus personagens não contam como lucro.
   - **Projeções:** ganho esperado em 7, 30 e 90 dias, com a faixa de variação.
+  - **Dados do jogo:** o que o app lê de cada personagem, quando cada leitura se atualiza e tudo o que o jogo envia, com as ideias do que ainda dá para usar.
   - **Com o app fechado:** ao voltar, mostra quanto gold e XP cada personagem ganhou enquanto isso.
   - **Valores em gold, R$ ou US$**, pela cotação lida no jogo ou pela que você digitar.
 - **Avisos do Windows** (desligados por padrão): conta saiu do jogo, personagem morreu, personagem parado na hunt, stamina baixa.
@@ -57,7 +60,7 @@ Vá em **[Releases](../../releases/latest)** e baixe `HUNTERA-Companion-Setup-<v
 - Tudo fica só no seu PC, em `%APPDATA%\HUNTERA Companion\`. Nada é enviado para fora.
 - Além do site do jogo, o app só consulta as Releases deste repositório no GitHub, para procurar atualizações. Nenhum dado seu vai nessa consulta.
 - Nomes de outros jogadores não são gravados, com duas exceções: o comprador de uma venda que **você** confirmou e o vendedor de uma oferta do RMT, que o app apaga quando a oferta sai do ar ou depois de 7 dias sem ser vista.
-- Chat e mensagens privadas não são lidos.
+- O conteúdo do chat e das mensagens privadas não é usado nem guardado. Para a tela Dados do jogo, o app só conta quantas mensagens de cada tipo chegaram e quais campos elas têm, sem os valores.
 
 ## Atualizar
 **A partir da versão 0.9.2, o app se atualiza sozinho:**
